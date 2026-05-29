@@ -1,0 +1,43 @@
+Create a publication-ready academic taxonomy diagram suitable for a Q1 robotics journal. The layout should be a clean, symmetric top-down hierarchical tree diagram.
+White background, clean layout, no decorative elements, publication-ready quality at 300 DPI.
+
+ROOT NODE (Top Center):
+A prominent rectangular block labeled "Deep Learning for Robot Arm Control".
+Color: Dark blue border, light gray fill.
+Arrows point down from the ROOT node branching into four main categories on the second level.
+
+LEVEL 2 CATEGORIES (Four nodes aligned horizontally):
+1. "Supervised Learning"
+2. "Reinforcement Learning"
+3. "Imitation Learning"
+4. "Hybrid Methods"
+Color for Level 2 nodes: Medium blue borders, white fill.
+
+LEVEL 3 LEAF NODES (Connected below their respective Level 2 parents via thin downward arrows):
+
+Under "Supervised Learning":
+- "Neural IK Solvers"
+- "End-to-End Visuomotor Policies"
+
+Under "Reinforcement Learning":
+- "Model-Free (DDPG / PPO / SAC)"
+- "Model-Based (Dreamer / PlaNet)"
+- "Offline RL (Decision Transformer)"
+
+Under "Imitation Learning":
+- "Behavior Cloning (ACT / Diffusion Policy)"
+- "Inverse RL / GAIL"
+- "Human Teleoperation (Mobile ALOHA)"
+
+Under "Hybrid Methods":
+- "Physics-Informed (PINNs / DeLaN)"
+- "Residual RL"
+- "Foundation Models (RT-2 / Octo)"
+
+Design Improvements:
+- All boxes should be clean rectangles with sharp or subtly rounded corners.
+- Use thin, crisp orthogonal (right-angled) arrows connecting parent to child nodes.
+- Maintain perfect alignment for peer nodes at each level.
+- Font should be academic, sans-serif (e.g., Helvetica or DejaVu Sans), clearly legible.
+- Color palette: Subtle variations of blue and gray, professional and minimal. No gradients, shadows, or 3D effects.
+- Vector-like clarity suitable for IEEE/Elsevier format.

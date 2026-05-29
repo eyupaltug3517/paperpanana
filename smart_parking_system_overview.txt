@@ -1,0 +1,42 @@
+A professional academic system overview infographic for a Q1 IEEE journal paper. White background, clean layout, 300 DPI, no decorative elements.
+
+Overall layout is a strictly logical top-to-bottom vertical column flowchart with 5 main stages, plus a final output box. Each stage is represented as a visually rich rectangular block. Every stage must be connected to the next one below it by a single thick arrow pointing strictly downwards (↓).
+
+STAGE 1 — "Parking Lot Image Input"
+A small realistic aerial photo thumbnail of a parking lot embedded inside a rounded rectangle box. Label: "Input: RGB Parking Lot Image". Color: steel blue border.
+
+THICK ARROW POINTING DOWNWARDS (↓)
+
+STAGE 2 — "YOLOv8 Object Detection"
+The same parking lot thumbnail but now with red bounding boxes drawn over occupied stalls and green bounding boxes over empty stalls. Small YOLOv8 logo text. Below the image: two pill-shaped labels "Occupied: 26" in red and "Vacant: 14" in green. Color: orange border.
+
+THICK ARROW POINTING DOWNWARDS (↓)
+
+STAGE 3 — "Feature Extraction per Vacant Space"
+A small annotated diagram of a single vacant stall bounding box with three measurement arrows pointing outward:
+- A dashed line from stall center to a magenta dot (Entry Point), labeled "DTE = √((mx−ex)² + (my−ey)²)"
+- A horizontal double-arrow across the stall width labeled "ΔW = W − W_car"
+- A vertical double-arrow across the stall height labeled "ΔH = H − H_car"
+Color: light green border.
+
+THICK ARROW POINTING DOWNWARDS (↓)
+
+STAGE 4 — "Fuzzy Logic Scoring"
+Left side: a small 2×2 grid of triangular membership function mini-plots (DTE, ΔW, ΔH, Rank Score) with colored curves.
+Right side: a small table showing 3 example vacant spaces with their input values and resulting Rank Scores (e.g. V1: DTE=90px → Score=82 "Excellent", V5: DTE=390px → Score=48 "Moderate").
+Color: golden yellow border.
+
+THICK ARROW POINTING DOWNWARDS (↓)
+
+STAGE 5 — "CRITIC + TOPSIS Decision"
+Left side: a small 2-column weight table showing CRITIC weights for DTE (0.207), ΔW (0.244), ΔH (0.279), Rank Score (0.270).
+Right side: a horizontal ranked bar chart of 5 vacant spaces by C* score, top bar highlighted in bright green with a star icon labeled "BEST: V2", others in muted blue.
+Color: purple border.
+
+THICK ARROW POINTING DOWNWARDS (↓)
+
+FINAL OUTPUT BOX — "Recommended Parking Space"
+The original parking lot thumbnail one more time, with only the recommended stall highlighted in bold cyan bounding box and a large star symbol above it. Label below: "Optimal Vacant Space Identified".
+Color: dark green border, slightly larger box.
+
+Style: IEEE Access journal figure, DejaVu Sans or Helvetica font, subfigure labels in bold, thin connecting arrows with arrowheads, no shadows, no gradients, muted academic color palette, vector-like precision, 300 DPI.

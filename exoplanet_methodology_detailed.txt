@@ -1,0 +1,25 @@
+Generate a publication-quality methodology figure that visually represents the proposed model architecture and learning pipeline in a style consistent with modern Transformer-based research papers.
+
+The model builds upon a multi-stage learning framework integrating classical machine learning, deep learning, and reinforcement learning components for exoplanet detection from photometric time-series data.
+
+The input consists of raw light-curve sequences obtained from NASA Kepler and K2 missions. These sequences are first passed through a preprocessing module including sigma clipping for outlier suppression, min–max normalization for scale alignment, and SMOTE-based resampling to mitigate class imbalance.
+
+The preprocessed sequences are transformed into structured representations and fed into parallel learning branches. In the classical learning branch, feature vectors are processed using ensemble and kernel-based classifiers. In the deep learning branch, hierarchical convolutional architectures extract high-level temporal representations. In the reinforcement learning branch, the environment state is defined by the processed light-curve observations, and policy optimization is performed using actor–critic and value-based methods.
+
+Each learning branch produces intermediate prediction scores that are forwarded to a unified evaluation module. Model performance is assessed using accuracy, precision, recall, and macro-averaged F1 score, while reinforcement learning agents are additionally evaluated using cumulative reward.
+
+The final decision layer aggregates the outputs and determines the presence or absence of exoplanet transit events.
+
+The figure should depict the full end-to-end pipeline, including data acquisition, preprocessing, model architecture blocks, evaluation metrics, and output decision flow.
+
+Visual style requirements:
+
+Clean, schematic, and minimal
+
+Vector-based blocks with arrows indicating data flow
+
+No decorative illustrations or astronomical artwork
+
+White background with muted academic color palette
+
+Suitable for direct inclusion in a Q1 journal article (Materials and Methods section)

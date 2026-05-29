@@ -1,0 +1,38 @@
+Create a high-quality academic architecture diagram suitable for a Q1 journal (IEEE / Elsevier / Springer style), illustrating a modular AI-based exoplanet detection pipeline.
+
+The figure must follow a clean, minimal, and technical schematic style (no infographic icons, no gradients, no playful colors), with soft pastel tones, thin vector lines, rounded rectangles, and consistent typography.
+
+The architecture is arranged strictly from left to right and consists of the following blocks:
+
+Data Acquisition Layer
+A rectangular block labeled “Data Acquisition Layer” containing raw light-curve time-series inputs from NASA Kepler and K2 datasets. Inputs are represented as aligned signal vectors (time vs flux), not icons or illustrations.
+
+Preprocessing Stage
+A vertically stacked block labeled “Preprocessing Stage” with three internal sub-blocks:
+– Sigma-Clipping (±3σ Outlier Removal)
+– Feature Normalization ([0,1] Range)
+– SMOTE (Class Imbalance Mitigation)
+Arrows clearly indicate sequential data flow.
+
+Model Abstraction Layer
+A large central block labeled “Model Abstraction Layer” divided into three clearly separated internal modules with dashed boundaries:
+– Classical Machine Learning Models (Decision Trees, Random Forest, Gradient Boosting, SVM, XGBoost, LightGBM)
+– Deep Learning Architectures (ResNet, DenseNet, EfficientNet, VGG-based models)
+– Reinforcement Learning Module (PPO, A3C, SARSA)
+
+The internal layout must resemble a formal computational block diagram, not a flowchart.
+
+Performance Assessment Layer
+A final block labeled “Performance Assessment Layer” containing Accuracy, Precision, Recall, and F1-Macro metrics.
+
+The output arrow leads to “Exoplanet Detection Results”.
+
+The overall visual language must match the style of modern Transformer architecture figures used in top-tier AI journals:
+– no emojis
+– no clipart
+– no shadows
+– no decorative backgrounds
+– neutral academic color palette
+– precise alignment and spacing
+
+The figure should look appropriate for direct inclusion as “Figure 2: Architecture of the proposed AI-based exoplanet detection framework”.

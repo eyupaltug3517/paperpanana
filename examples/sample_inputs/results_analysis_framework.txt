@@ -1,0 +1,20 @@
+Our results analysis framework integrates quantitative performance evaluation and SHAP-based interpretability analysis to systematically assess the impact of data augmentation across PB5–PB8 configurations.
+
+The input to the Results pipeline consists of trained CNN models obtained under four progressive augmentation settings (PB5, PB6, PB7, PB8). For each configuration, the model produces predicted class probabilities corresponding to the three secondary structure categories: Coil (C), Beta-sheet (E), and Alpha-Helix (H).
+
+The first stage of analysis computes standard evaluation metrics, including Accuracy, Precision, Recall, and F1-score. These metrics quantify classification effectiveness and enable cross-configuration performance comparison.
+
+The second stage performs comparative performance analysis across PB configurations, identifying trends and potential saturation effects under increasing augmentation intensity.
+
+In parallel, SHAP-based positional attribution analysis is conducted to quantify residue-level contributions for each class. Feature-level Shapley values (phi_i) are aggregated into position-wise importance scores (s1–s15), enabling structural motif localization analysis.
+
+The results pipeline includes:
+1. Evaluation metric computation (Accuracy, Precision, Recall, F1)
+2. Comparative performance assessment (PB5–PB8)
+3. SHAP positional attribution analysis (s1–s15)
+4. Class-specific contribution pattern identification (C, E, H)
+5. Integrated performance–interpretability synthesis
+
+The final stage integrates quantitative performance metrics with positional attribution sharpness to identify a performance–interpretability "Sweet Spot". This unified evaluation framework allows systematic understanding of how augmentation intensity influences both predictive accuracy and internal decision structure.
+
+The diagram visually represents two parallel analytical streams—performance evaluation and interpretability analysis—that converge into a final integrated insight block labeled "Performance–Interpretability Sweet Spot".

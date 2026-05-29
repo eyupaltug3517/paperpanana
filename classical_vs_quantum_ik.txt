@@ -1,0 +1,51 @@
+Create a high-quality academic methodology diagram suitable for a Q1 journal (e.g., IEEE Transactions on Robotics, Nature Scientific Reports), illustrating a Comparative Study of Classical and Quantum Neural Approaches for Solving the Inverse Kinematics (IK) of Industrial Robots.
+
+ The figure must be a clean, structured block diagram with a left-to-right flow, using professional vector-style elements, neutral academic colors (blues, teals, grays, whites), and consistent typography (LaTeX-style font).
+
+ Architecture Layout:
+
+ 1. Problem Formulation & Data Generation (Left Side)
+ A block labeled "Forward Kinematics Data Generation".
+ – Input: Random Joint Angles (Θ1, Θ2, ..., Θ6) within limits.
+ – Process: Denavit-Hartenberg (D-H) Parameters transformation.
+ – Output: Target Cartesian Position & Orientation (x, y, z, α, β, γ).
+ – Visual cue: A schematic of a 6-DOF Industrial Robot Arm with coordinate frames.
+
+ 2. The Comparative Framework (Center - Parallel Tracks)
+ The pipeline splits into two distinct, parallel methodology branches processing the Cartesian Input (x, y, z, ...):
+
+ Branch A: Classical Approach (ANN-IK)
+ – Block: "Classical Artificial Neural Network (ANN)"
+ – Internal Structure:
+   – Input Layer (6 Nodes)
+   – Hidden Layers (Dense, ReLU Activation)
+   – Output Layer (6 Joint Angles)
+ – Training: Backpropagation (Gradient Descent).
+ – Visual cue: Standard neuron connection diagram.
+
+ Branch B: Quantum Approach (QNN-IK)
+ – Block: "Hybrid Quantum Neural Network (HQNN)"
+ – Internal Structure:
+   – Classical-to-Quantum Encoding (Angle Embedding / Amplitude Encoding)
+   – Variational Quantum Circuit (VQC) with Parametrized Rotation Gates (Rx, Ry, Rz) and Entanglement Layers (CNOT).
+   – Quantum Measurement (Expectation Values to Classical Output).
+ – Training: Classical Optimizer (COBYLA / Adam) updating Quantum Parameters.
+ – Visual cue: Quantum Circuit Score annotation (lines with gates).
+
+ 3. Solution Validation (Convergence)
+ Both branches output "Predicted Joint Angles (Θ_pred)".
+ A shared block labeled "Forward Kinematics Validation".
+ – Process: Apply FK to predicted angles to get "Achieved Position".
+ 
+ 4. Performance Assessment (Right Side)
+ A final evaluation block comparing:
+ – Position Error (Euclidean Distance).
+ – Orientation Error.
+ – Comparison Metrics: "MSE Loss", "Convergence Speed", "Computational Cost".
+
+ Visual Style Requirements:
+ – Strict academic style.
+ – Clear separation between "Classical (Blue/Gray tone)" and "Quantum (Teal/Purple tone)" paths.
+ – Arrows indicating data flow (Pos -> Model -> Angles -> Error Check).
+ – Mathematical notation (e.g., f(x) = y) where appropriate.
+ – Minimalist, vector-based, no unnecessary decorations.

@@ -1,0 +1,12 @@
+A single composite academic figure for a Q1 IEEE journal paper, white background, clean layout, no decorative elements, publication-ready quality at 300 DPI.
+
+The figure is divided into two panels arranged side by side:
+
+LEFT PANEL (60% width): Top-down aerial photograph of a real outdoor parking lot, sharp focus, neutral daylight, flat perspective, clearly defined rectangular stalls. Cars visible in most stalls. Overlaid computer vision annotations: thin red bounding boxes on occupied stalls labeled "Occupied", thin green bounding boxes on vacant stalls labeled "Vacant", one vacant stall outlined in bold cyan labeled "Recommended — V3 (C*=0.668)", a small magenta filled circle near the lot entrance labeled "Entry Point". Clean white sans-serif annotation text, minimal overlay, photographic realism, no artistic filters.
+
+RIGHT PANEL (40% width): Three stacked technical sub-figures:
+  TOP: A triangular fuzzy membership function plot on a white grid, x-axis labeled "Distance to Entry (px)", three colored triangular curves labeled "Close", "Medium", "Far", y-axis labeled "Membership degree μ", axis lines thin black, IEEE style.
+  MIDDLE: A horizontal bar chart showing TOPSIS Relative Closeness scores for 8 vacant spaces (V1–V8), one bar highlighted in green (highest score), others in steel blue, x-axis labeled "C* Score (0–1)", clean grid lines, no background fill.
+  BOTTOM: A small pie or bar chart showing CRITIC criterion weights for four criteria: DTE, Width Diff, Height Diff, Rank Score, with percentage labels, muted academic color palette.
+
+Overall style: IEEE Access journal figure, DejaVu Sans font, thin black panel borders, subfigure labels (a) and (b) in bold bottom-left corners, no shadows, no gradients, no 3D effects, vector-like clarity.

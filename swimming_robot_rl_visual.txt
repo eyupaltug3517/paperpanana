@@ -1,0 +1,35 @@
+Create a highly visual, diagram-centric academic figure for a Q1 journal, illustrating the bio-inspired reinforcement learning framework for legged swimming robot locomotion.
+
+Focus on VISUAL REPRESENTATION over text. Use schematics, icons, and plots to convey information, minimizing written labels.
+
+Layer 1: Bio-Inspired Robot Model (Visual Focus)
+– SHOW a clear 2D schematic of the robot limb (Hip, Knee, Ankle joints).
+– Visually highlight the "Webbed Foot" with a shape, not just text.
+– Use curved arrows to indicate joint rotation (DOF).
+
+Layer 2: Kinematic Modeling (Visual Focus)
+– SHOW the kinematic chain visually (links and joints connected).
+– Instead of writing out the full matrix equation, display a visual coordinate frame transformation (x, y axes rotating/translating).
+– Visual arrow vector showing "Propulsion Direction".
+
+Layer 3: Action Space (Visual Focus)
+– Display a visual plot or dial representing the discrete action sets (angles).
+– Show a timeline or cycle visual indicating the "Swimming Cycle".
+
+Layer 4: Environment & Reward (Visual Focus)
+– SHOW a 3D-style box or water tank representing the "Simulation Environment".
+– Visual elements for "Water", "Drag" (wavy lines or force arrows), and "Current".
+– Reward Function: Show a simple graph (Reward vs. Distance) or icons representing "Distance +" and "Safety".
+
+Layer 5: RL Algorithm (Visual Focus)
+– Visual Neural Network diagram (nodes and edges) for the Deep RL section (Actor-Critic).
+– A visual lookup table grid for the Tabular Q-Learning section.
+
+Final Output (Visual Focus)
+– Show a Trajectory Plot (curved line) representing the "Learned Path".
+– Visual comparison: Two small path sketches, one straight (Learned) vs one chaotic (Unlearned).
+
+Style:
+– High contrast, clean vector lines.
+– Use visual metaphors (gears for processing, brain for AI, waves for environment).
+– Minimal text labels, strictly for identification.

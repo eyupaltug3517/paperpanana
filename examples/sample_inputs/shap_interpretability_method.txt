@@ -1,0 +1,17 @@
+Our interpretability framework is based on SHapley Additive exPlanations (SHAP), a cooperative game theory–based method for quantifying feature-level contributions to model predictions.
+
+The input to the SHAP module is a trained 1D CNN model together with a sliding window protein sequence representation of dimension 15 × 20 (one-hot encoded). For each input instance, the CNN produces class probability outputs corresponding to the three secondary structure categories: Coil (C), Beta-sheet (E), and Alpha-Helix (H).
+
+SHAP computes feature attribution scores by estimating the marginal contribution of each input feature across all possible feature coalitions. In this study, KernelExplainer is used to approximate Shapley values for each feature in the one-hot encoded input space.
+
+Since each residue position is represented by a 20-dimensional encoding, feature-level Shapley values are aggregated across the encoding dimension to obtain position-wise contribution scores for each sliding window position (s1–s15).
+
+The interpretability pipeline consists of the following stages:
+1. Sliding window input (15 × 20 one-hot matrix)
+2. Forward propagation through the trained CNN
+3. SHAP KernelExplainer computation
+4. Feature-level Shapley value estimation (phi_i)
+5. Aggregation into position-wise importance scores
+6. Class-specific attribution visualization
+
+This framework enables residue-level interpretability by mapping CNN predictions back to biologically meaningful positional contributions. The resulting attribution profiles reveal motif localization behavior and allow comparative analysis of positional importance across different dataset configurations.

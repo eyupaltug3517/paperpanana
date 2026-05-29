@@ -1,0 +1,37 @@
+Structure of the Work: Workflow for Protein Secondary Structure Prediction and Interpretability
+
+Create a high-resolution scientific workflow diagram titled "Structure of the Work" designed for publication in a Q1-level bioinformatics or machine learning journal.
+
+The layout must be horizontal (left-to-right) and divided into three clearly defined phases, connected by thin directional arrows.
+
+Phase I — Data Strategy
+- Problem Definition
+- Protein Secondary Structure Prediction
+- Iterative Data Augmentation (PB5–PB8)
+- This phase should visually represent the data preparation and augmentation strategy.
+
+Phase II — Model Learning
+- Sliding Window Representation (15 residues)
+- CNN-Based Classification
+- Multi-class Prediction (C, E, H)
+- This phase represents the learning architecture and classification mechanism.
+
+Phase III — Interpretability & Insight
+- SHAP Positional Attribution Analysis
+- Class-Specific Contribution Mapping
+- Performance–Interpretability Sweet Spot Identification
+- This phase highlights explainability and analytical integration.
+
+Design Requirements:
+- Clean, minimal, flat vector style
+- White background
+- Soft blue-gray tones for phase boxes
+- Subtle rounded corners
+- Thin dark-gray arrows between phases
+- No icons, no gradients, no 3D effects
+- No shadows or decorative elements
+- Professional academic typography (Helvetica / Arial style)
+- Balanced spacing and symmetrical alignment
+- Suitable for IEEE / Elsevier / Nature-affiliated journals
+- Publication-ready appearance
+- The final image should resemble a professional scientific workflow figure commonly seen in high-impact journals.

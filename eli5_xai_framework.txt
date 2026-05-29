@@ -1,0 +1,105 @@
+Create a high-quality academic diagram for a Q1 Data Science journal (IEEE/Elsevier standard), illustrating the ELI5 (Explain Like I'm 5) explainable AI framework as applied to chaotic transformation-based machine learning.
+
+The figure must follow the structure of Figure 4 from the paper, showing how database features (X, Y, Z) flow through the system to produce class-specific feature weight explanations.
+
+Architecture Layout:
+
+1. Data Source (Left Side)
+A cylindrical database icon labeled "Database" or "Robotic Arm Dataset".
+– Represents the source of chaotic-transformed features.
+– Three parallel arrows emerge, each labeled with a feature: X, Y, Z.
+– Clean, minimal database cylinder with horizontal lines.
+
+2. Feature Representation (Center-Left)
+Three circular nodes arranged vertically:
+– Top circle: "X" (X-coordinate feature)
+– Middle circle: "Y" (Y-coordinate feature)  
+– Bottom circle: "Z" (Z-coordinate feature)
+– Use neutral colors (light orange/peach or light gray).
+– Each circle connects to the class label node.
+
+3. Class Label Node (Center-Top)
+A single circular node labeled "Class".
+– Positioned above the feature weight matrix.
+– Receives input from all three feature nodes (X, Y, Z).
+– Arrows from this node point down to three class labels.
+
+4. Class Labels (Center, Below Class Node)
+Three circular nodes arranged horizontally:
+– "Label 1" (Class 1)
+– "Label 2" (Class 2)
+– "Label 3" (Class 3)
+– Use a distinct color (light green or light blue).
+
+5. Feature Weight Matrix (Center-Right)
+A 3×3 matrix showing ELI5 feature weights.
+– Rows: Features X, Y, Z
+– Columns: Label 1, Label 2, Label 3
+– Display actual weight values from the paper:
+  * X weights: [0.4069 values for each class]
+  * Y weights: [0.2978 values for each class]
+  * Z weights: [0.1273 values for each class]
+– Use rectangular boxes with light purple/pink fill.
+– Clear grid structure with consistent spacing.
+
+6. Interpretation Output (Bottom)
+A rectangular box with light red/salmon fill showing:
+– "Effect of Z on class Label 2" (or similar interpretation text)
+– Demonstrates how ELI5 provides human-readable explanations.
+
+7. Connection Flow
+– Database → Features (X, Y, Z): Straight arrows
+– Features → Class: Converging arrows
+– Class → Labels: Diverging arrows  
+– Features → Weight Matrix: Horizontal arrows
+– Weight Matrix → Interpretation: Downward arrow
+
+Visual Style Requirements:
+
+Publication-Grade Clarity:
+All elements must be immediately understandable without color. Use shape, position, and labels as primary distinguishing features.
+
+Strict Geometric Precision:
+– Perfect circles for nodes (equal diameter)
+– Perfect rectangles for weight boxes (equal size)
+– Aligned grid structure for the weight matrix
+– Consistent arrow thickness and style
+
+Minimal Color Palette:
+– Database: Light cyan/blue
+– Feature nodes (X, Y, Z): Light orange/peach
+– Class node: Yellow/gold
+– Class labels: Light green
+– Weight matrix: Light purple/pink
+– Interpretation box: Light red/salmon
+– All colors must be pastel/desaturated for professional appearance
+
+Typography Standards:
+– Font: Helvetica, Arial, or Computer Modern
+– Feature labels: Bold, 10-12pt
+– Weight values: Regular, 9-10pt
+– All text horizontally aligned within shapes
+– No decorative fonts or styling
+
+Line and Border Standards:
+– All shapes: Thin black borders (1-1.5pt)
+– Arrows: Simple, straight lines with standard arrowheads
+– No curved arrows, no decorative elements
+– Consistent line weight throughout
+
+Spatial Organization:
+– Left-to-right information flow
+– Vertical alignment of similar elements
+– Symmetric spacing around the class label node
+– Weight matrix perfectly aligned in grid formation
+
+IEEE/Elsevier Compliance:
+– Figure must be legible when reduced to single-column width (3.5 inches)
+– All text must remain readable at 300 DPI
+– No gradients, shadows, or 3D effects
+– Suitable for grayscale printing
+
+Annotation Requirements:
+– Minimal text labels (only essential identifiers)
+– No redundant annotations
+– Caption will explain the figure, not the diagram itself

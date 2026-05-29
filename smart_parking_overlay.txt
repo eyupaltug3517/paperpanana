@@ -1,0 +1,18 @@
+Create a high-resolution, photorealistic computer vision visualization suitable for a Q1 academic paper.
+
+A bird's-eye view of a modern urban parking lot, aerial perspective, daytime, photorealistic style. Most parking spaces are occupied by cars; a few spaces are empty.
+
+Overlaid on the photorealistic scene:
+- Glowing green bounding boxes highlight the empty spaces.
+- Red bounding boxes mark the occupied spaces.
+- A bright cyan glowing box marks the single best recommended parking space.
+- A subtle star symbol floats above the cyan recommended space.
+- A small navigation arrow is drawn on the ground guiding toward the recommended spot.
+
+In the corner of the scene:
+- A semi-transparent AI overlay HUD panel.
+- The panel shows simulated fuzzy logic curves and a small bar chart ranking the empty spaces.
+
+Overall mood and aesthetic:
+- Smart city, intelligent systems, clean technology.
+- Cinematic lighting, super high detail, 8K, professional computer vision visualization aesthetic.

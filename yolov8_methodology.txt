@@ -1,0 +1,13 @@
+Generate a publication-quality architectural figure that illustrates the YOLOv8 object detection framework in a style consistent with high-impact computer vision research papers.
+
+The proposed detection model is based on the YOLOv8 architecture, which follows a fully convolutional, anchor-free, single-stage detection paradigm optimized for real-time performance and high detection accuracy.
+
+The input to the network consists of RGB images resized to a fixed spatial resolution. These inputs are first processed by the backbone network, which is responsible for hierarchical feature extraction. The backbone is composed of convolutional layers and C2f blocks that enhance gradient flow while reducing computational redundancy. Spatial Pyramid Pooling – Fast (SPPF) is employed at the end of the backbone to capture multi-scale contextual information.
+
+The extracted feature maps are forwarded to the neck module, which utilizes a Path Aggregation Network (PAN-FPN) structure. This module performs top-down and bottom-up feature fusion to combine low-level spatial features with high-level semantic representations, enabling robust multi-scale object detection.
+
+The detection head follows a decoupled design, separating classification and regression branches. Unlike anchor-based detectors, YOLOv8 adopts an anchor-free detection strategy, directly predicting object center points, bounding box offsets, and class probabilities. This design simplifies the detection pipeline and improves convergence stability.
+
+Bounding box regression is optimized using IoU-based loss functions, while classification confidence is learned through independent probability estimation. Predictions are generated at multiple feature scales to support detection of objects with varying sizes.
+
+The figure should clearly visualize the three main components—backbone, neck, and head—along with the data flow between them, highlighting multi-scale feature maps and the anchor-free decoupled detection head.

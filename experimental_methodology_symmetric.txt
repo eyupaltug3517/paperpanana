@@ -1,0 +1,52 @@
+Experimental Methodology Framework: Two-Row Symmetric Pipeline for Protein Prediction
+
+Create a publication-ready scientific workflow diagram suitable for a Q1 bioinformatics journal.
+
+The diagram must be horizontal (left-to-right) and structured in two aligned rows forming a clean, symmetric pipeline.
+
+Remove gradient backgrounds. Use solid soft light-gray or pale blue blocks with thin dark-gray borders. The design must be minimal, flat, and professional.
+
+Structure:
+
+Top Row:
+1. Dataset Construction
+   - Protein sequence fragments
+   - Sliding window (15 residues)
+   - PB5–PB8 augmentation
+
+2. Feature Encoding
+   - One-hot encoding (20 amino acids)
+   - Input tensor: 15 × 20
+
+3. CNN Architecture
+   - Conv1D layers
+   - Global Max Pooling
+   - Dense layers
+   - Softmax (C, E, H)
+
+Bottom Row:
+4. Model Training
+   - Cross-entropy loss
+   - Adam optimizer
+
+5. Explainability Analysis
+   - SHAP KernelExplainer
+   - Positional attribution mapping
+
+6. Performance Evaluation
+   - Accuracy
+   - Precision
+   - Recall
+   - F1-score
+
+Design Improvements:
+- Use thin uniform arrows to connect the flow from Block 1 to 2, 2 to 3, then 3 to 4 (curved transition), and 4 to 5, 5 to 6.
+- Perfect horizontal alignment across both rows.
+- Equal box sizes for visual symmetry.
+- Smaller, academic font (Helvetica/Arial).
+- No rounded heavy corners (use sharp or very subtly rounded).
+- No shadow.
+- No gradient.
+- High-resolution vector style.
+- Suitable for IEEE / Elsevier layout.
+- Final appearance: A crisp, professional laboratory/computational pipeline figure.

@@ -1,0 +1,13 @@
+Fuzzy Logic Architecture Description
+
+Our model builds on the classical fuzzy inference system architecture, comprising fuzzification, rule evaluation, inference, and defuzzification stages, with several structured enhancements to improve interpretability and decision robustness.
+
+The input variables are first mapped into linguistic representations through a fuzzification layer. Each crisp input is transformed into fuzzy sets using predefined membership functions, including triangular and trapezoidal functions. These membership functions encode expert knowledge by defining degrees of membership over normalized input domains.
+
+The fuzzified inputs are then processed by a rule base consisting of R fuzzy IF–THEN rules. Each rule represents a local decision pattern by combining input linguistic terms through logical conjunction operators. Rule activation strengths are computed using a T-norm operator, enabling soft aggregation of multiple antecedents while preserving uncertainty propagation.
+
+In the inference layer, activated rules are aggregated using a Mamdani-style inference mechanism. The resulting fuzzy output sets are combined across all rules through a max–min composition, yielding a unified fuzzy output representation. This formulation ensures smooth decision surfaces and gradual transitions between neighboring rule regions.
+
+To produce a crisp system output, the aggregated fuzzy output is passed to a defuzzification layer. The centroid (center-of-gravity) method is employed to compute the final output value, providing a stable and interpretable mapping from fuzzy conclusions to numerical decisions.
+
+The modular structure of the fuzzy logic architecture enables transparent reasoning, rule-level interpretability, and direct incorporation of expert knowledge, while maintaining flexibility for integration with data-driven or learning-based components.

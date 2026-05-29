@@ -1,0 +1,52 @@
+Materials and Methods Framework: Experimental Pipeline for Protein Structure Prediction
+
+Create a high-resolution scientific methodological workflow diagram titled "Materials and Methods Framework" suitable for publication in a Q1-level bioinformatics or machine learning journal.
+
+The diagram must be horizontal (left-to-right) and represent the complete experimental pipeline.
+
+The workflow should contain the following structured blocks connected with thin directional arrows:
+
+1. Dataset Construction
+   - Protein sequence fragments
+   - Sliding window (15 residues)
+   - PB5–PB8 iterative augmentation
+
+2. Feature Encoding
+   - One-hot encoding (20 amino acids)
+   - Input tensor shape: (15 × 20)
+
+3. CNN Architecture
+   - Conv1D layers
+   - Global Max Pooling
+   - Dense layers
+   - Softmax output (C, E, H)
+
+4. Model Training
+   - Cross-entropy loss
+   - Adam optimizer
+   - Multi-class classification
+
+5. Explainability Analysis
+   - SHAP KernelExplainer
+   - Positional attribution scores
+   - Class-specific contribution mapping
+
+6. Performance Evaluation
+   - Accuracy
+   - Precision
+   - Recall
+   - F1-score
+
+Design Requirements:
+- Clean, minimal, flat vector style
+- White background
+- Soft blue-gray blocks
+- Subtle rounded corners
+- Thin dark-gray arrows
+- No gradients, no 3D effects
+- No icons
+- Academic typography (Helvetica/Arial)
+- Balanced spacing
+- IEEE/Elsevier/Nature publication ready
+
+The final output should resemble a professional experimental pipeline figure commonly seen in high-impact journals.

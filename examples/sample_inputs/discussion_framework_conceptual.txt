@@ -1,0 +1,31 @@
+Our discussion framework conceptualizes the evolutionary behavior of the proposed CNN model under progressive data augmentation (PB5–PB8) by jointly examining predictive performance and SHAP-based interpretability dynamics.
+
+The input to the conceptual diagram consists of four trained CNN configurations corresponding to PB5, PB6, PB7, and PB8 augmentation levels. Each configuration produces classification outputs for the three secondary structure categories: Coil (C), Beta-sheet (E), and Alpha-Helix (H), together with SHAP-based positional attribution profiles.
+
+The first analytical stream represents predictive performance evolution across augmentation levels. Performance metrics (Accuracy, Precision, Recall, F1-score) show a progressive increase from PB5 to PB7, followed by stabilization or mild saturation at PB8.
+
+The second analytical stream represents interpretability dynamics. SHAP-based positional attribution patterns evolve from distributed importance profiles (PB5) to increasingly localized and sharp motif peaks (PB6–PB7), followed by slight smoothing or diffusion at PB8, suggesting a regularization-like effect under intensified augmentation.
+
+The diagram should illustrate four sequential stages (PB5 -> PB6 -> PB7 -> PB8) arranged from left to right, showing:
+- PB5: Broad and distributed positional contributions
+- PB6: Emerging motif localization
+- PB7: Sharp and sparse attribution peaks (optimal stage)
+- PB8: Slight diffusion of attribution sharpness
+
+Two parallel trend indicators:
+- Predictive Performance (monotonic increase then plateau)
+- Interpretability Sharpness (increase then mild smoothing)
+
+The final stage should emphasize PB7 as the "Performance-Interpretability Sweet Spot," where classification effectiveness and attribution clarity are simultaneously maximized.
+
+The diagram must be conceptual rather than data-driven. It should not contain numeric values but instead abstract representations of trend evolution.
+
+Design requirements:
+- Clean scientific vector style
+- Horizontal progression layout
+- Minimalistic academic design
+- White background
+- Subtle color differentiation between performance and interpretability streams
+- Publication-ready (Q1 journal standard)
+- No decorative or 3D elements
+- Professional typography (Helvetica/Arial style)

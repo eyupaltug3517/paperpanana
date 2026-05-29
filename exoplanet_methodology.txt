@@ -1,0 +1,62 @@
+Title: Overall Methodology Pipeline for AI-Based Exoplanet Detection Using NASA Photometric Data
+
+Layout:
+Use a left-to-right or top-to-bottom pipeline structure with clearly separated blocks connected by arrows.
+
+Blocks and content (exact order):
+
+1. Data Sources
+NASA Kepler Mission
+K2 Mission
+KOI (Kepler Object of Interest) dataset
+Photometric light curves (flux vs. time)
+
+2. Data Preprocessing
+Sigma Clipping (outlier removal, ±3σ)
+Normalization (min–max scaling to [0,1])
+SMOTE (synthetic minority oversampling)
+Noise reduction and class balancing
+
+3. Feature Representation
+Time-series light curve representation
+Statistical flux features
+
+4. Learning Models (Three parallel branches)
+4a. Classical Machine Learning
+Decision Tree
+Random Forest
+Gradient Boosting
+XGBoost
+LightGBM
+Support Vector Machine
+
+4b. Deep Learning
+ResNet
+DenseNet
+EfficientNet
+VGG19
+
+4c. Reinforcement Learning
+PPO (Proximal Policy Optimization)
+A3C (Asynchronous Advantage Actor-Critic)
+SARSA
+
+5. Model Evaluation
+Accuracy
+Precision
+Recall
+F1-score (macro)
+Average reward (for RL models)
+
+6. Output and Decision Layer
+Transit detected / Not detected
+Comparative performance analysis
+Model selection based on dataset characteristics
+
+Visual Style:
+Flat design, no illustrations or cartoons
+Thin lines, rounded rectangles
+Consistent typography (sans-serif)
+No decorative space elements
+Scientific and professional tone
+White background and soft blue-gray color palette.

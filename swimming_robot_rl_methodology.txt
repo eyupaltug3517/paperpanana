@@ -1,0 +1,79 @@
+Create a high-quality academic methodology architecture diagram suitable for a Q1 journal (IEEE Access / Elsevier / Springer style), summarizing the complete Materials and Methods pipeline of a bio-inspired reinforcement learning framework for legged swimming robot locomotion.
+
+The figure must follow a strict scientific block-diagram style with clean vector lines, neutral pastel colors, consistent typography, and no decorative elements. Avoid icons, gradients, shadows, clipart, or presentation-style graphics. The visual language should match figures commonly used in robotics and reinforcement learning journals.
+
+The architecture is arranged from left to right and organized into five hierarchical layers, each clearly labeled.
+
+Layer 1: Bio-Inspired Robot Model
+
+A block labeled “Beaver-Inspired Hind-Limb Robot Model” showing a simplified planar schematic of a single hind limb with three revolute joints:
+– Hip
+– Knee
+– Ankle
+
+Annotate “3-DOF Planar Limb” and “Webbed Foot End-Effector”.
+Include a note: “Forelimbs folded; propulsion via hind limb paddling”.
+
+Layer 2: Kinematic Modeling
+
+A block labeled “Forward Kinematic Model” containing:
+– Serial kinematic chain (Body → Hip → Knee → Ankle → End-Effector)
+– Homogeneous transformation matrices
+– Equation reference: T_0^4 = T_0^1 * T_1^2(theta_hip) * T_2^3(theta_knee) * T_3^4(theta_ankle)
+
+Annotate: “End-effector displacement along x-axis used for propulsion estimation”.
+
+Layer 3: Bio-Inspired Discrete Action Space
+
+A block labeled “Biological Action Space Discretization” containing:
+– Joint angle ranges (hip, knee, ankle)
+– Uniform sampling over swimming cycle
+– Discrete action sets: N = {5, 10, 25}
+– Each action maps to a joint-angle triplet
+
+Annotate: “State transfer: s_{t+1} = a_t” and “Self-transitions masked”.
+
+Layer 4: Swimming Environment and Reward
+
+A block labeled “Swimming Environment (Simulation)” containing:
+– Pool size: 2 × 1.2 × 1.5 m
+– Simplified physics model
+– Propulsion force from limb motion
+– Velocity-proportional drag
+– Optional constant current disturbance
+– Stochastic noise term
+
+Below it, a sub-block labeled “Reward Function” including:
+– Distance-based reward scaling
+– Safety-limited reward magnitudes
+– Forward displacement as primary signal
+
+Layer 5: Reinforcement Learning Algorithms
+
+A block labeled “Reinforcement Learning Control” divided into two sub-sections:
+
+Tabular Method
+– Q-Learning
+– ε-greedy exploration
+– Discrete state–action table
+
+Deep RL Methods
+– A2C
+– A3C
+– PPO
+– MLP-based actor–critic networks
+
+Annotate: “Policies learned within 30 episodes”.
+
+Final Output
+
+A final block labeled “Learned Swimming Policy” leading to:
+– Forward locomotion
+– Episode reward trajectories
+– Policy comparison under calm and disturbed water
+
+The figure must be suitable for direct inclusion as:
+
+“Figure X. Overview of the bio-inspired reinforcement learning framework for legged swimming robot locomotion.”
+
+Ensure clear arrows indicating data and control flow between layers, balanced spacing, and professional academic aesthetics.

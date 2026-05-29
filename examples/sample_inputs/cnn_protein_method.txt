@@ -1,0 +1,11 @@
+Our model is based on a 1D Convolutional Neural Network architecture specifically designed for protein secondary structure classification using sliding window representations.
+
+The input consists of fixed-length protein sequence windows of 15 residues. Each residue is encoded using one-hot encoding over the 20 standard amino acids, resulting in an input tensor of dimension 15 × 20. This representation preserves categorical residue identity while enabling convolutional motif learning.
+
+The encoded input is processed through a 1D convolutional block composed of multiple convolutional filters with shared parameters across the sequence dimension. Each convolutional layer applies local receptive fields over neighboring residues, capturing short-range structural motifs. The convolution operation is followed by a ReLU activation function to introduce non-linearity.
+
+To aggregate the most discriminative motif activations across the sequence, a Global Max Pooling layer is applied. This operation compresses the variable positional activations into a fixed-length feature vector by selecting the maximum activation per filter, thereby emphasizing the strongest learned structural signals.
+
+The pooled representation is passed to a fully connected dense layer, enabling high-level feature integration across convolutional channels. The final classification layer consists of a linear projection followed by a softmax activation function to produce class probabilities over three secondary structure categories: Coil (C), Beta-sheet (E), and Alpha-Helix (H).
+
+The architecture is intentionally shallow and position-focused to facilitate residue-level interpretability via SHAP-based attribution analysis. The sliding window design ensures that each prediction is associated with a localized structural context, enabling position-wise contribution mapping (s1–s15).

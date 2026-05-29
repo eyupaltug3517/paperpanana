@@ -1,0 +1,52 @@
+Create a high-quality academic methodology diagram suitable for a Q1 medical AI journal (e.g., IEEE TMI, Elsevier, Nature Scientific Reports), illustrating a comparative study between YOLO-based object detection and CNN-based classification for Brain Tumor Detection.
+
+ The figure must be a clean, structured block diagram with a left-to-right flow, using professional vector-style elements, neutral academic colors (blues, grays, whites), and consistent typography.
+
+ Architecture Layout:
+
+ 1. Data Acquisition & Input
+ A block labeled "MRI Image Dataset" (e.g., Br35H / Kaggle).
+ Visual representation: A stack of grayscale "MRI Scan" conceptual placeholders.
+ Label: "T1-Weighted Brain MRI Images".
+
+ 2. Preprocessing Pipeline
+ A vertical block showing sequential steps:
+ – Image Resizing (256x256 / 640x640)
+ – Intensity Normalization (Min-Max)
+ – Data Augmentation (Rotation, Flip, Brightness)
+ – Data Splitting (80% Train, 10% Val, 10% Test)
+
+ 3. Comparative Modeling Framework (The Core Section)
+ The pipeline splits into two distinct, parallel parallel branches to show the comparison:
+
+ Branch A: Object Detection Approach (YOLOv8)
+ – Block: "YOLOv8 Architecture"
+ – Internal sub-blocks: "Backbone (CSPDarknet)", "Neck (PANet)", "Head (Decoupled)"
+ – Output: "Bounding Box Regression + Class Probability"
+ – Visual cue: An image with a red bounding box around a tumor.
+
+ Branch B: Deep Classification Approach (CNN / Transfer Learning)
+ – Block: "Convolutional Neural Network (CNN)"
+ – Internal sub-blocks: "Conv Layers", "Pooling", "Fully Connected Layers", "Softmax"
+ – Models: "Custom CNN" or "ResNet/VGG"
+ – Output: "Global Binary Classification (Tumor / No Tumor)"
+ – Visual cue: A label "Tumor Detected: 98%".
+
+ 4. Training & Optimization
+ A shared block or separate blocks indicating:
+ – Loss Functions (YOLO: IoU + CIoU / CNN: Cross-Entropy)
+ – Optimization (Adam / SGD)
+
+ 5. Comparative Evaluation & Metrics
+ A unified block where both branches converge:
+ – "Performance Comparison"
+ – Metrics: Accuracy, Precision, Recall, F1-Score
+ – Specifics: "mAP@0.5" (for YOLO) vs "Confusion Matrix" (for CNN)
+
+ 6. Final Decision
+ A final output block designated "Diagnosis & Localization".
+
+ Visual Style Requirements:
+ – Strict academic style: No cartoons, no vibrant neon colors.
+ – Use arrows to show the flow clearly splitting after preprocessing and converging at evaluation.
+ – The "Comparison" aspect must be visually obvious through the parallel structure.
